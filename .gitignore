@@ -1,0 +1,36 @@
+# Data files
+*.csv
+*.json
+*.xml
+*.xlsx
+*.xls
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Data directories
+Data/
+Outputs/data/
+
+# Large files
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+.venv
