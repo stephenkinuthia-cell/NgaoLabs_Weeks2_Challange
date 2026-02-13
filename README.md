@@ -177,14 +177,14 @@ This project is a comprehensive Exploratory Data Analysis (EDA) of the **Zindi L
 
 ## Skills Demonstrated
 
- Data Loading & Exploration
- Missing Data Identification & Handling
- Feature Engineering
- Data Aggregation with groupby()
- Statistical Analysis
- Data Visualization (Multiple plot types)
- Data Cleaning & Export
- Professional Documentation
+1. Data Loading & Exploration
+2. Missing Data Identification & Handling
+3. Feature Engineering
+4. Data Aggregation with groupby()
+5. Statistical Analysis
+6. Data Visualization (Multiple plot types)
+7. Data Cleaning & Export
+8. Professional Documentation
 
 ---
 
